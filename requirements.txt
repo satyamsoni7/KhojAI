@@ -1,0 +1,6 @@
+opencv-python
+face_recognition
+numpy
+fastapi
+uvicorn
+python-multipart
